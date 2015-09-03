@@ -1,14 +1,16 @@
-1-You can learn anything on Khan Academy
-2-The Power of Yet by Dr. Carol Dweck on TED
-3 Carol Dweck, Growth Mindsets and Motivation on TED-ed
- 
-OUTLINE
-Aintro concept of "Yet" thinking
-B-research
-C-personal experience
-D-conclusion
 
+# Sources
+* **1-You can learn anything on Khan Academy**
+* **2-The Power of Yet by Dr. Carol Dweck on TED**
+* **3 Carol Dweck, Growth Mindsets and Motivation on TED-ed**
+*  
+*## _** OUTLINE**_
+* A-intro concept of "Yet" thinking
+* B-research
+* C-personal experience
+* D-conclusion
 
+### Draft
 Draft
 +<h1>The Right Mindset: Reflections on Carol Dweck's Motivation Research & The Power of "Yet"</h1>
 +
